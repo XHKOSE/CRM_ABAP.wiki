@@ -8,6 +8,6 @@ The essential customizations are not explained in detail. Rather, they're touche
 
 ## BAdI Implementations
 
-* BAdI implementation sample code for triggering alerts
+* [BAdI implementation sample code for triggering alerts](https://github.com/XHKOSE/CRM_ABAP/wiki/BAdI-Implementation-for-triggering-alerts)
 
 ***
