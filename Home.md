@@ -2,7 +2,7 @@
 
 This repository intends to cover the ABAP source codes for various development objects (BAdI implementations, function modules, methods etc) for SAP's CRM and SOLMAN solutions.
 
-The essential customizations are out of scope for this repository and they are not explained in detail. Rather, they're touched only as pre-requisites for the shared source codes here
+The required customizations are out of scope for this repository and they are not explained in detail. Rather, they're touched only as pre-requisites for the shared source codes here
 
 ***
 
