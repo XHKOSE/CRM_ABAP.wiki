@@ -13,6 +13,6 @@
 
 ## About BAdI Implementation
 
-* The containers used in alert content is set via function module **SWC_ELEMENT_SET** (see [SAP Note 821188](https://websmp230.sap-ag.de/sap(bD1lbiZjPTAwMQ==)/bc/bsp/sno/ui_entry/entry.htm?param=69765F6D6F64653D3030312669765F7361706E6F7465735F6E756D6265723D38323131383826) for details)
+* The containers used in alert content are set via function module **SWC_ELEMENT_SET** (see [SAP Note 821188](https://websmp230.sap-ag.de/sap(bD1lbiZjPTAwMQ==)/bc/bsp/sno/ui_entry/entry.htm?param=69765F6D6F64653D3030312669765F7361706E6F7465735F6E756D6265723D38323131383826) for details)
 * Recipient determination may vary according to business requirement. In our case, it's the partner specified with _"AGENT_PARTNER_FCT"_ partner function in the related business transaction.
 * For activities, URL for business transaction is generated via custom function module **ZCRM_WEBUI_URL_BUILD**
